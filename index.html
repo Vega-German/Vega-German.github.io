@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV | Germán Vega Meza - Data Scientist & Tech Lead</title>
+    <!-- Carga de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Carga de Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    
+    <!-- Enlace CRÍTICO a la hoja de estilos externa -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="p-6 sm:p-12">
+    
+    <!-- Navegación Fija (Sticky) -->
+    <nav class="fixed-nav px-6 sm:px-12 py-4 flex justify-end">
+        <div class="flex flex-wrap space-x-6 text-base font-semibold">
+            <a href="#about" class="text-gray-700 hover:text-blue-600 transition duration-150">
+                ACERCA DE MÍ
+            </a>
+            <a href="#experiencia" class="text-gray-700 hover:text-blue-600 transition duration-150">
+                EXPERIENCIA
+            </a>
+            <a href="#habilidades" class="text-gray-700 hover:text-blue-600 transition duration-150">
+                HABILIDADES
+            </a>
+            <a href="#educacion" class="text-gray-700 hover:text-blue-600 transition duration-150">
+                EDUCACIÓN
+            </a>
+        </div>
+    </nav>
+    
+    <!-- Contenedor Principal (Ahora 100% Ancho) -->
+    <div class="cv-main-container relative space-y-12"> <!-- Aumentado space-y -->
+
+        <!-- 1. ACERCA DE MÍ (Fondo Blanco - 100% Ancho) -->
+        <section id="about" class="text-center pt-16 pb-10 px-6 sm:px-8 bg-white rounded-lg">
+            <div class="max-w-5xl mx-auto"> <!-- Contenido interno centrado para legibilidad -->
+                <h2 class="subtle-section-title mb-10">Acerca de Mí</h2>
+                
+                <!-- Placeholder de Foto de Perfil - RECTANGULAR Y MÁS GRANDE (w-48 h-48) -->
+                <div class="mx-auto w-50 h-56 bg-gray-300 flex items-center justify-center overflow-hidden mb-8 profile-photo-container shadow-xl">
+                    <img src="./assets/perfil1.jpeg" onerror="this.onerror=null; this.src='https://placehold.co/192x192/3b82f6/ffffff?text=FOTO'" alt="Foto de perfil de Germán Vega Meza" class="w-full h-full object-cover">
+                </div>
+                
+                <!-- Nombre y Título - Estilo moderno y sutil -->
+                <h1 class="text-2xl sm:text-3xl font-light tracking-widest text-gray-900">GERMÁN VEGA MEZA</h1>
+                <p class="text-xl sm:text-2xl font-semibold mt-1 text-gray-600 mb-8">
+                    Lead Product Owner, Data Scientist (MCD) & Líder de Ingeniería
+                </p>
+
+                <!-- Iconos de Contacto Centrados - USANDO FONT AWESOME -->
+                <div class="flex flex-wrap justify-center text-base space-x-6 mb-10">
+                    <div class="flex items-center text-gray-700 hover:text-blue-500 transition duration-150">
+                        <i class="fa-solid fa-envelope mr-1 text-blue-500 text-lg"></i>
+                        <span>gpvegam@gmail.com</span>
+                    </div>
+                    <a href="https://Vega-German.github.io" target="_blank" class="hover:text-blue-500 flex items-center text-gray-700 transition duration-150">
+                        <i class="fa-brands fa-github mr-1 text-blue-500 text-lg"></i>
+                        <span>GitHub/Vega-German</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/gpvegam/" target="_blank" class="hover:text-blue-500 flex items-center text-gray-700 transition duration-150">
+                        <i class="fa-brands fa-linkedin mr-1 text-blue-500 text-lg"></i>
+                        <span>LinkedIn/gpvegam</span>
+                    </a>
+                </div>
+
+                <!-- Resumen Profesional -->
+                <p class="text-lg text-gray-700 leading-relaxed max-w-4xl mx-auto">
+                    Ingeniero con más de 15 años de experiencia en gestión de proyectos TI y liderazgo de productos digitales. Sólido expertise en automatización (RPA), metodologías ágiles (Scrum Máster/PO) y aseguramiento de calidad. Actualmente en transición al ámbito de la Ciencia de Datos, cursando un Magíster en MCD (PUC). Busco aplicar mi visión estratégica y mi conocimiento en IA/ML y Cloud (AWS, GCP) para impulsar la transformación tecnológica.
+                </p>
+            </div>
+        </section>
+
+        <!-- 2. EXPERIENCIA PROFESIONAL (Fondo Gris Suave - 100% Ancho) -->
+        <section id="experiencia" class="py-16 px-6 sm:px-8 bg-[#eef2f5] rounded-lg"> <!-- Aumentado padding vertical -->
+            <h2 class="subtle-section-title">Experiencia Profesional</h2>
+            
+            <!-- El contenido del timeline sí está centrado para mejor lectura -->
+            <div class="timeline-container px-4"> 
+                
+                <!-- Puesto 1 (Impar: Izquierda) -->
+                <div class="timeline-item-block">
+                    <!-- Dot icon ajustado para el nuevo fondo gris (#eef2f5) -->
+                    <div class="timeline-dot-icon" style="box-shadow: 0 0 0 4px #eef2f5;">+</div>
+                    <div class="timeline-content-wrapper">
+                        <!-- Fechas/Título del lado opuesto (VISIBLE EN ESCRITORIO) -->
+                        <div class="timeline-date-side">
+                            <p class="text-sm font-semibold text-blue-600">2023 - Presente</p>
+                            <p class="text-lg font-bold text-gray-900 mt-1">Jefe de Proyectos</p>
+                        </div>
+                        <!-- Tarjeta de Contenido -->
+                        <div class="timeline-info-card bg-white p-6 rounded-lg border border-gray-100"> <!-- Aumentado padding interno -->
+                            <!-- Información visible en móvil (ya que timeline-date-side está oculto en < 1024px) -->
+                            <p class="text-sm font-semibold text-blue-600 mb-1 lg:hidden mobile-date-info">2023 - Presente</p>
+                            <h3 class="text-lg font-bold text-gray-900 lg:hidden mobile-date-info">Jefe de Proyectos</h3>
+                            <p class="text-blue-600 font-medium mt-1">Tesorería General de la República</p>
+                            <ul class="list-disc ml-5 text-gray-700 text-base space-y-1 mt-2">
+                                <li>Dirijo el portafolio de proyectos TI, asegurando el cumplimiento del alcance en tiempo y presupuesto.</li>
+                                <li>Automatización de flujos mediante herramientas de Google (Sheets, Looker) y Apps Script.</li>
+                                <li>Análisis de resultados de proyectos vs. objetivos de negocio para la alineación estratégica.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Puesto 2 (Par: Derecha) -->
+                <div class="timeline-item-block">
+                    <div class="timeline-dot-icon" style="box-shadow: 0 0 0 4px #eef2f5;">+</div>
+                    <div class="timeline-content-wrapper">
+                        <!-- Fechas/Título del lado opuesto (VISIBLE EN ESCRITORIO) -->
+                        <div class="timeline-date-side">
+                            <p class="text-sm font-semibold text-blue-600">2020 - 2023</p>
+                            <p class="text-lg font-bold text-gray-900 mt-1">Jefe de Aseguramiento de Calidad de Software (QA)</p>
+                        </div>
+                        <!-- Tarjeta de Contenido -->
+                        <div class="timeline-info-card bg-white p-6 rounded-lg border border-gray-100"> <!-- Aumentado padding interno -->
+                            <!-- Información visible en móvil -->
+                            <p class="text-sm font-semibold text-blue-600 mb-1 lg:hidden mobile-date-info">2020 - 2023</p>
+                            <h3 class="text-lg font-bold text-gray-900 lg:hidden mobile-date-info">Jefe de Aseguramiento de Calidad de Software (QA)</h3>
+                            <p class="text-blue-600 font-medium mt-1">Tesorería General de la República</p>
+                            <ul class="list-disc ml-5 text-gray-700 text-base space-y-1 mt-2">
+                                <li>**Logro Clave:** Implementación de un *framework* para pruebas automatizadas, con **reducción del 40%** en horas-hombre de QA.</li>
+                                <li>Liderazgo técnico del equipo de QA y diseño de paneles de control (Looker Studio).</li>
+                                <li>Impulsé la mejora continua aplicando el Análisis de Datos para identificar cuellos de botella.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Puesto 3 (Impar: Izquierda) -->
+                <div class="timeline-item-block">
+                    <div class="timeline-dot-icon" style="box-shadow: 0 0 0 4px #eef2f5;">+</div>
+                    <div class="timeline-content-wrapper">
+                         <!-- Fechas/Título del lado opuesto (VISIBLE EN ESCRITORIO) -->
+                        <div class="timeline-date-side">
+                            <p class="text-sm font-semibold text-blue-600">2018 - 2020</p>
+                            <p class="text-lg font-bold text-gray-900 mt-1">Lead Product Owner</p>
+                        </div>
+                        <!-- Tarjeta de Contenido -->
+                        <div class="timeline-info-card bg-white p-6 rounded-lg border border-gray-100"> <!-- Aumentado padding interno -->
+                            <!-- Información visible en móvil -->
+                            <p class="text-sm font-semibold text-blue-600 mb-1 lg:hidden mobile-date-info">2018 - 2020</p>
+                            <h3 class="text-lg font-bold text-gray-900 lg:hidden mobile-date-info">Lead Product Owner</h3>
+                            <p class="text-blue-600 font-medium mt-1">Tesorería General de la República</p>
+                            <ul class="list-disc ml-5 text-gray-700 text-base space-y-1 mt-2">
+                                <li>Lideré la creación y estrategia de productos digitales de alto impacto (Billetera Virtual, Pasarela de Pago).</li>
+                                <li>Responsable del diseño de *roadmap* y gestión del *Product Backlog* en entornos Scrum.</li>
+                                <li>Diseño de modelos de datos (PLSqlp) e implementación de servicios web para interoperabilidad.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Puesto 4 (Par: Derecha) -->
+                <div class="timeline-item-block">
+                    <div class="timeline-dot-icon" style="box-shadow: 0 0 0 4px #eef2f5;">+</div>
+                    <div class="timeline-content-wrapper">
+                         <!-- Fechas/Título del lado opuesto (VISIBLE EN ESCRITORIO) -->
+                        <div class="timeline-date-side">
+                            <p class="text-sm font-semibold text-blue-600">2005 - 2007</p>
+                            <p class="text-lg font-bold text-gray-900 mt-1">Analista Programador</p>
+                        </div>
+                        <!-- Tarjeta de Contenido -->
+                        <div class="timeline-info-card bg-white p-6 rounded-lg border border-gray-100"> <!-- Aumentado padding interno -->
+                            <!-- Información visible en móvil -->
+                            <p class="text-sm font-semibold text-blue-600 mb-1 lg:hidden mobile-date-info">2005 - 2007</p>
+                            <h3 class="text-lg font-bold text-gray-900 lg:hidden mobile-date-info">Analista Programador</h3>
+                            <p class="text-blue-600 font-medium mt-1">IBM Chile</p>
+                            <ul class="list-disc ml-5 text-gray-700 text-base space-y-1 mt-2">
+                                <li>Customización de IBM Websphere Commerce y desarrollo de funcionalidades para *back-office*.</li>
+                                <li>Diseño y desarrollo de soluciones web en proyectos de *e-commerce* y banca.</li>
+                                <li>Desarrollo de funcionalidades para back-office de Banco Santander México.</li>
+                                <li>Implementación de autómatas y servidores de impresión en arquitectura Atacama.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- 3. HABILIDADES, EDUCACIÓN Y CERTIFICACIONES (Fondo Blanco - 100% Ancho) -->
+        <section class="py-16 px-6 sm:px-8 bg-white rounded-lg"> <!-- Aumentado padding vertical -->
+            <h2 class="subtle-section-title">Habilidades y Educación</h2>
+            <!-- Centramos el contenido interno para evitar que se estire demasiado -->
+            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10"> <!-- Aumentado el gap -->
+                
+                <!-- Habilidades Técnicas -->
+                <div id="habilidades" class="md:col-span-1">
+                    <h2 class="section-title text-left text-base">Habilidades Técnicas</h2>
+                    <div class="text-base space-y-4"> <!-- Aumentado tamaño de fuente y espacio -->
+                        <div>
+                            <h3 class="font-semibold text-gray-800">Data & Cloud</h3>
+                            <p class="text-gray-600">Python, Análisis de Datos, AWS, GCP, PLSQL, Oracle.</p>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-800">Desarrollo & Frameworks</h3>
+                            <p class="text-gray-600">Java, NodeJS, React, Angular, JavaScript, TypeScript, CSS, HTML</p>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-800">Gestión & Metodología</h3>
+                            <p class="text-gray-600">Scrum (PO/SM), RPA, DevOps, ITIL, Jira, GitHub, G-Suite.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Educación -->
+                <div id="educacion" class="md:col-span-1">
+                    <h2 class="section-title text-left text-base">Educación</h2>
+                    <div class="space-y-6 text-base"> <!-- Aumentado tamaño de fuente y espacio -->
+                        <div class="text-gray-700">
+                            <p class="font-bold text-gray-900">Magíster en Ciencia de Datos (en curso)</p>
+                            <p class="text-blue-600">Pontificia Universidad Católica de Chile</p>
+                            <p class="text-sm text-gray-500">Finalización 2025</p>
+                        </div>
+                        <div class="text-gray-700">
+                            <p class="font-bold text-gray-900">Diplomado en Administración y Dirección de Proyectos</p>
+                            <p class="text-blue-600">Pontificia Universidad Católica de Chile</p>
+                            <p class="text-sm text-gray-500">2017</p>
+                        </div>
+                        <div class="text-gray-700">
+                            <p class="font-bold text-gray-900">Ingeniero Civil Industrial</p>
+                            <p class="text-blue-600">Universidad Central</p>
+                            <p class="text-sm text-gray-500">2014</p>
+                        </div>
+                        <div class="text-gray-700">
+                            <p class="font-bold text-gray-900">Ingeniero de Ejecución en Computación</p>
+                            <p class="text-blue-600">Universidad Central</p>
+                            <p class="text-xs text-gray-500">2007</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificaciones -->
+                <div id="certificaciones" class="md:col-span-1">
+                    <h2 class="section-title text-left text-base">Certificaciones</h2>
+                    <ul class="space-y-3 text-base text-gray-700"> <!-- Aumentado tamaño de fuente y espacio -->
+                        <li class="flex items-center"><span class="text-blue-500 mr-2 font-semibold">→</span>Scrum Product Owner (ID 721470)</li>
+                        <li class="flex items-center"><span class="text-blue-500 mr-2 font-semibold">→</span>Scrum Máster (ID 722404)</li>
+                        <li class="flex items-center"><span class="text-blue-500 mr-2 font-semibold">→</span>Certificación Gestor de Proyectos CCP - IPMA Chile</li>
+                        <li class="flex items-center"><span class="text-blue-500 mr-2 font-semibold">→</span>Fundamentos ITIL V3</li>
+                        <li class="flex items-center"><span class="text-blue-500 mr-2 font-semibold">→</span>ISTQB Tester Foundation Level</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>

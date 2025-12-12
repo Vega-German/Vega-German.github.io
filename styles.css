@@ -1,0 +1,183 @@
+/* Estilos base */
+body {
+    font-family: 'Inter', sans-serif;
+    /* Fondo muy sutil, similar al de la imagen */
+    background-color: #f0f2f5; 
+    padding-top: 5rem; /* Espacio para la navegación fija */
+}
+/* Estilos para títulos de sub-sección (Habilidades, Educación, etc.) */
+.section-title {
+    color: #3b82f6;
+    font-size: 1.5rem;
+    font-weight: 700;
+    padding-bottom: 0.25rem;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+    text-align: center;
+}
+/* Título de sección principal (Acerca de Mí, Experiencia) */
+.subtle-section-title {
+    font-size: 2.25rem; /* Aumentado de 2rem */
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 3.5rem; /* Aumentado el margen inferior */
+    text-align: center; 
+}
+.subtle-section-title:after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 3px;
+    background-color: #3b82f6;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+/* Estilo para el borde de la foto para que se vea más grueso y RECTANGULAR */
+.profile-photo-container {
+    border: 6px solid #e5e7eb; /* Borde más grueso y en gris claro */
+    border-radius: 8px; /* Borde ligeramente redondeado para un look moderno */
+}
+
+/* --- Estilos del Timeline --- */
+.timeline-container {
+    position: relative;
+    /* Aumentado el ancho máximo */
+    max-width: 1000px; 
+    margin: 0 auto;
+}
+/* Línea central del timeline */
+.timeline-container:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 100%;
+    width: 2px;
+    background-color: #e5e7eb;
+    z-index: 10;
+}
+/* Contenedor de cada item - AUMENTADO ESPACIO VERTICAL */
+.timeline-item-block {
+    padding-bottom: 5rem; /* Aumentado de 4rem */
+    position: relative;
+    z-index: 20;
+}
+
+.timeline-content-wrapper {
+    display: flex;
+    align-items: flex-start;
+    position: relative;
+}
+
+/* Punto central con efecto de icono */
+.timeline-dot-icon {
+    position: absolute;
+    width: 32px;
+    height: 32px;
+    background-color: #3b82f6; /* Azul */
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 300;
+    top: 0;
+    z-index: 30;
+    left: 50%;
+    transform: translateX(-50%);
+    /* El anillo coincide con el fondo de la sección de experiencia */
+    box-shadow: 0 0 0 4px #eef2f5; 
+    border: 1px solid #c7d2fe;
+}
+
+/* Definición de la estructura de dos columnas para escritorio */
+@media (min-width: 1024px) {
+    
+    /* PUESTOS IMPARES (Contenido a la izquierda) */
+    .timeline-item-block:nth-child(odd) .timeline-content-wrapper {
+        flex-direction: row-reverse; 
+        justify-content: flex-start;
+    }
+    .timeline-item-block:nth-child(odd) .timeline-date-side {
+        /* Fecha a la derecha, pegada al centro */
+        text-align: right; 
+        padding-right: 40px; 
+        width: 50%;
+    }
+    .timeline-item-block:nth-child(odd) .timeline-info-card {
+        /* Tarjeta se separa del centro CON MARGEN */
+        margin-right: 40px; /* Espacio clave */
+        width: calc(50% - 40px); /* Ajuste de ancho */
+    }
+
+    /* PUESTOS PARES (Contenido a la derecha) */
+    .timeline-item-block:nth-child(even) .timeline-content-wrapper {
+        flex-direction: row; 
+        justify-content: flex-end;
+    }
+    .timeline-item-block:nth-child(even) .timeline-date-side {
+        /* Fecha a la izquierda, pegada al centro */
+        text-align: left; 
+        padding-left: 40px; 
+        width: 50%;
+    }
+    .timeline-item-block:nth-child(even) .timeline-info-card {
+        /* Tarjeta se separa del centro CON MARGEN */
+        margin-left: 40px; /* Espacio clave */
+        width: calc(50% - 40px); /* Ajuste de ancho */
+    }
+
+    /* Ajuste de padding de las tarjetas internas */
+    .timeline-info-card > * {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
+
+/* Estilos específicos para la fecha y la tarjeta en mobile */
+@media (max-width: 1023px) {
+     .timeline-container:before {
+         left: 16px; 
+    }
+    .timeline-dot-icon {
+        left: 16px;
+        transform: translateX(-50%);
+    }
+    .timeline-info-card {
+        margin-top: 1.5rem;
+        margin-left: 2.5rem;
+        width: 100%;
+    }
+    /* MOSTRAR FECHAS DENTRO DEL CONTENIDO EN MÓVIL */
+    .timeline-date-side {
+        display: none; 
+    }
+    .timeline-info-card .mobile-date-info {
+        display: block; /* Muestra el bloque de fecha y cargo en la tarjeta */
+    }
+    .timeline-item-block {
+        padding-left: 0; 
+    }
+}
+
+/* Contenedor principal sin estilos visuales (flat) */
+.cv-main-container {
+    background-color: transparent;
+    box-shadow: none;
+    border-radius: 0;
+    overflow: visible; 
+    width: 100%; 
+}
+
+/* Estilo para la barra de navegación fija */
+.fixed-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100; 
+    background-color: white; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+}
